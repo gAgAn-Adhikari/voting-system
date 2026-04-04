@@ -1,0 +1,3 @@
+Bagmati,Hari,ga
+Koshi,Ram,PartyA
+Koshi,Hari,PartyB
